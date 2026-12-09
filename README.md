@@ -6,7 +6,7 @@
 
 ┊┊. my pronounce are she/her and rarely other & another.  
 
-┊┊.rus/eng BUT i was born Russian and i speak it. 
+┊┊.rus/eng BUT i was born Russian and  speak it. 
 
 ┊┊. in tipology im istp sx6w5 sx614 (I won’t say anything more.)
 
