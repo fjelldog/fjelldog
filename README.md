@@ -1,11 +1,12 @@
-## my introduse . . . 
-hii i go by fjell or фьель in rus.(https://pin.it/6V3ngZvTS)
-![собака](https://pin.it/6V3ngZvTS)
+<img width="532" height="320" alt="загружено" src="https://github.com/user-attachments/assets/45231aab-34df-4695-aff6-4bf6cec197c6" />
 
 
-**fjelldog/fjelldog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+
+
+
+
+
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
@@ -13,6 +14,7 @@ Here are some ideas to get you started:
 - 🤔 I’m looking for help with ...
 - 💬 Ask me about ...
 - 📫 How to reach me: ...
+
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
