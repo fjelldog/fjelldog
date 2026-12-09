@@ -1,5 +1,5 @@
 ## my introduse . . . 
-(https://pin.it/6V3ngZvTS)
+!(https://pin.it/6V3ngZvTS)
 <!--
 **fjelldog/fjelldog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
